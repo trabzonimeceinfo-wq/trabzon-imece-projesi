@@ -6,14 +6,15 @@ import 'firebase/compat/storage';
 // This is the configuration for your Firebase project.
 // It's crucial that these values are correct for the application to connect to Firebase services.
 // Replace the placeholder values with your actual Firebase project credentials.
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyCwXkywps89HuCR7zl0A18XLADbrIMwzY8",
-  authDomain: "basit-uclu.firebaseapp.com",
-  databaseURL: "https://basit-uclu.firebaseio.com",
-  projectId: "basit-uclu",
-  storageBucket: "basit-uclu.firebasestorage.app",
-  messagingSenderId: "292747472039",
-  appId: "1:292747472039:web:48073c4d92ad96b8fa3f82"
+  apiKey: "AIzaSyA_km88LeZtGQtegZx9JKnaPGQLWIfy4Vc",
+  authDomain: "trabzonimece61-f8164.firebaseapp.com",
+  projectId: "trabzonimece61-f8164",
+  storageBucket: "trabzonimece61-f8164.firebasestorage.app",
+  messagingSenderId: "1036145338679",
+  appId: "1:1036145338679:web:8a8b5342f3d377dc4f92b2",
+  measurementId: "G-2RQ4D5TM1B"
 };
 
 
